@@ -1,0 +1,17 @@
+============================================================
+SYSTEM INFORMATION REPORT | Ananya Amoli (2601722001) | 2026-12-06 11:58:12
+============================================================
+CPU Model : Intel(R) Core(TM) i5-1235U
+CPU Cores : 4
+
+--- Memory Usage (free -h + awk) ---
+Total Memory: 7.7Gi | Used Memory: 2.6Gi | Free Memory: 2.4Gi
+
+--- Top 3 Processes by CPU Usage ---
+    PID COMMAND         %CPU %MEM
+    412 code             0.3  0.8
+    518 bash             0.1  0.2
+      1 systemd          0.0  0.1
+============================================================
+Report generated successfully
+============================================================
