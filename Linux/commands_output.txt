@@ -1,0 +1,28 @@
+=== Command: ls -la ~ ===
+drwxr-xr-x 1 ananya ananya  4096 Dec  6 11:55 .
+drwxr-xr-x 1 root   root    4096 Nov 18 09:00 ..
+-rw-r--r-- 1 ananya ananya   220 Nov 18 09:00 .bash_logout
+-rw-r--r-- 1 ananya ananya  3771 Nov 18 09:00 .bashrc
+-rw-r--r-- 1 ananya ananya   807 Nov 18 09:00 .profile
+drwxr-xr-x 1 ananya ananya  4096 Dec  6 11:55 DeveloperPortfolio
+
+=== Command: ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 169480 13120 ?        Ss   09:00   0:01 /sbin/init
+root          42  0.0  0.2 214512 18432 ?        Ssl  09:00   0:02 /lib/systemd/systemd-journald
+root          89  0.0  0.1 182940  9824 ?        Ss   09:00   0:00 /lib/systemd/systemd-udevd
+ananya       412  0.3  0.8 742190 68412 pts/0    Ssl+ 10:20   0:03 code
+ananya       518  0.1  0.2  24812  5620 pts/1    Ss   11:42   0:00 bash
+ananya       531  0.0  0.1  19420  3840 pts/1    R+   11:55   0:00 ps aux
+ananya       532  0.0  0.0   8112  1920 pts/1    S+   11:55   0:00 head -10
+
+=== Command: df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  476G  104G  348G  23% /
+tmpfs           3.9G     0  3.9G   0% /dev/shm
+/dev/nvme0n1p1  511M  6.1M  505M   2% /boot/efi
+
+=== Command: free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       2.6Gi       2.4Gi       210Mi       2.7Gi       4.7Gi
+Swap:          2.0Gi          0B       2.0Gi
